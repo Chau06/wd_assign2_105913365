@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />	
+	<meta name="description" content="restaurants" />
+	<meta name="keywords" content="restaurants, dining, cuisine, reservation" />
+	<meta name="author" content="105913365" />
+	<title>Dining Quest - Restaurants</title>
+
+	<link href="css/style.css" rel="stylesheet" type="text/css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/script.js"></script>
+</head>
+
+<body>
+	<!--</header> -->
+    <header id="header">
+        <div id="logo"><img src="images/logo.png" alt="Dining Quest Logo" height="180" width="150"></div>
+        <div id="slogan"><h1>Dining Quest</h1></div>
+    </header>
+
+	<!-- Navigation -->
+	<nav class="mainNav">
+		<ul>
+			<li class="nav-item"><a href="index.html">Home</a></li>
+			<li class="nav-item"><a href="restaurants.html">Restaurants</a></li>
+			<li class="nav-item"><a href="recommend.html">Recommendations</a></li>
+			<li class="nav-item"><a href="register.html">Register</a></li>
+			<li class="nav-item"><a href="reservation.html">Reservation</a></li>
+		</ul>
+	</nav>
+
+	<!--Main Layout Container-->
+    <div class="container">
+		<!-- Main Content -->
+        <main class="mainContent">
+			<section class="restaurants">
+				<h2>Restaurant Listings</h2>
+                <!--italian -->
+				<article class="restaurantItem">
+                    <img class="restaurantImage" src="images/italian.png" alt="Italian pasta and pizza dishes" height="150" width="180">
+					<h3>Bella Roma</h3>
+                    
+					<div class="restaurantContent">	
+                        <div class="restaurantInfo">
+                            <ul class="restaurantDetails">
+                                <li><strong>Cuisine:</strong> Italian</li>
+                                <li><strong>Deposit:</strong>$25</li>
+                                <li><strong>Price Range:</strong>$40-$70 per person</li>
+                            </ul>
+                            <h4>Signature Dishes</h4>
+                            <ol class="menuList">
+                                <li>Truffle Pasta - $28</li>
+                                <li>Marghertia Pizza - $22</li>
+                                <li>Soup of the day - ask your waiter</li>
+                                <li>Tiramisu - $14</li>
+                            </ol>
+                            <p>Bella Roma delivers authentic Italian dining with handcrafted pasta and wood-fired pizzas.</p>
+                            <!--Reserve button -->
+                            <p><a class="buttonReserve" href="reservation.html">Reserve Now</a></p>
+                        </div>
+					</div>
+				</article>
+                <!--korean-->
+                <article class="restaurantItem">
+                    <img class="restaurantImage" src="images/korean.png" alt="Korean BBQ and traditional dishes" height="150" width="180">
+                    <h3>Seoul Garden</h3>
+
+                    <div class="restaurantContent">	
+                        <div class="restaurantInfo">
+                            <ul class="restaurantDetails">
+                                <li><strong>Cuisine:</strong> Korean</li>
+                                <li><strong>Deposit:</strong>$20</li>
+                                <li><strong>Price Range:</strong>$30-$60 per person</li>
+                            </ul>
+                            <h4>Signature Dishes</h4>
+                            <ol class="menuList">
+                                <li>Korean BBQ Set - $35</li>
+                                <li>Kimchi Stew - $20</li>
+                                <li>Korean Fried Chicken - $22</li>
+                                <li>Bibimbap - $18</li>
+                            </ol>
+                            <p>Seoul Garden offers authentic Korean flavours with sizzling BBQ and traditional home-style meals.</p>
+                            <!--Reserve button -->
+                            <p><a class="buttonReserve" href="reservation.html">Reserve Now</a></p>
+                        </div>
+					</div>
+                </article>
+                <!--mexican-->
+                <article class="restaurantItem">
+                    <img class="restaurantImage" src="images/mexican.png" alt="Mexican tacos and vibrant dishes" height="150" width="180">
+                    <h3>Casa Maya</h3>
+
+                    <div class="restaurantContent">	
+                        <div class="restaurantInfo">
+                            <ul class="restaurantDetails">
+                                <li><strong>Cuisine:</strong> Mexican</li>
+                                <li><strong>Deposit:</strong>$15</li>
+                                <li><strong>Price Range:</strong>$25-$55 per person</li>
+                            </ul>
+                            <h4>Signature Dishes</h4>
+                            <ol class="menuList">
+                                <li>Tacos al Pastor - $16</li>
+                                <li>Chicken Quesadilla - $14</li>
+                                <li>Nachos Supreme - $18</li>
+                                <li>Churros - $10</li>
+                            </ol>
+                            <p>Casa Maya brings bold and vibrant Mexican street food flavours in a lively setting.</p>
+                            <!--Reserve button -->
+                            <p><a class="buttonReserve" href="reservation.html">Reserve Now</a></p>
+                        </div>
+					</div>
+                </article>
+                <!--thai-->
+                <article class="restaurantItem">
+                    <img class="restaurantImage" src="images/thai.png" alt="Thai curries and noodle dishes" height="150" width="180">
+                    <h3>Thai Orchid</h3>
+
+                    <div class="restaurantContent">	
+                        <div class="restaurantInfo">
+                            <ul class="restaurantDetails">
+                                <li><strong>Cuisine:</strong> Thai</li>
+                                <li><strong>Deposit:</strong>$15</li>
+                                <li><strong>Price Range:</strong>$25-$50 per person</li>
+                            </ul>
+                            <h4>Signature Dishes</h4>
+                            <ol class="menuList">
+                                <li>Green Curry - $20</li>
+                                <li>Tom Yum Soup - $16</li>
+                                <li>Pad Thai - $18</li>
+                                <li>Mango Sticky Rice - $12</li>
+                            </ol>
+                            <p>Thai Orchid features fragrant spices and authentic Thai dishes made with fresh ingredients.</p>
+                            <!--Reserve button -->
+                            <p><a class="buttonReserve" href="reservation.html">Reserve Now</a></p>
+                        </div>
+					</div>
+                </article>
+                <!--chinese-->
+                <article class="restaurantItem">
+                    <img class="restaurantImage" src="images/chinese.png" alt="Traditional Chinese cuisine and specialties" height="150" width="180">
+                    <h3>Golden Dragon</h3>
+
+                    <div class="restaurantContent">	
+                        <div class="restaurantInfo">
+                            <ul class="restaurantDetails">
+                                <li><strong>Cuisine:</strong> Chinese</li>
+                                <li><strong>Deposit:</strong>$20</li>
+                                <li><strong>Price Range:</strong>$30-$65 per person</li>
+                            </ul>
+                            <h4>Signature Dishes</h4>
+                            <ol class="menuList">
+                                <li>Peking Duck - $32</li>
+                                <li>Kung Pao Chicken - $22</li>
+                                <li>Sweet and Sour Pork - $20</li>
+                                <li>Egg Tart - $6</li>
+                            </ol>
+                            <p>Golden Dragon features classic Chinese favourites and authentic regional specialties.</p>
+                            <!--Reserve button -->
+                            <p><a class="buttonReserve" href="reservation.html">Reserve Now</a></p>
+                        </div>
+					</div>
+                </article>
+                <!--french-->
+                <article class="restaurantItem">
+                    <img class="restaurantImage" src="images/french.png" alt="French fine dining" height="150" width="180">
+                    <h3>Le Petit Paris</h3>
+
+                    <div class="restaurantContent">	
+                        <div class="restaurantInfo">
+                            <ul class="restaurantDetails">
+                                <li><strong>Cuisine:</strong> French</li>
+                                <li><strong>Deposit:</strong>$30</li>
+                                <li><strong>Price Range:</strong>$50-$90 per person</li>
+                            </ul>
+                            <h4>Signature Dishes</h4>
+                            <ol class="menuList">
+                                <li>Beef Bourguignon - $36</li>
+                                <li>Duck Confit - $34</li>
+                                <li>French Onion Soup - $18</li>
+                                <li>Crème Brûlée - $14</li>
+                            </ol>
+                            <p>Le Petit Paris delivers elegant French cuisine with a refined and sophisticated atmosphere, also suitable for gatherings and celebrations.</p>
+                            <!--Reserve button -->
+                            <p><a class="buttonReserve" href="reservation.html">Reserve Now</a></p>
+                        </div>
+					</div>
+                </article>
+                <!--mideast-->
+                <article class="restaurantItem">
+                    <img class="restaurantImage" src="images/mideast.png" alt="Middle Eastern grilled meats and dips" height="150" width="180">
+                    <h3>Sahara Flame</h3>
+
+                    <div class="restaurantContent">	
+                        <div class="restaurantInfo">
+                            <ul class="restaurantDetails">
+                                <li><strong>Cuisine:</strong> Middle Eastern</li>
+                                <li><strong>Deposit:</strong>$20</li>
+                                <li><strong>Price Range:</strong>$30-$60 per person</li>
+                            </ul>
+                            <h4>Signature Dishes</h4>
+                            <ol class="menuList">
+                                <li>Mixed Grill Platter - $32</li>
+                                <li>Hummus & Pita - $12</li>
+                                <li>Falafel Wrap - $14</li>
+                                <li>Baklava - $10</li>
+                            </ol>
+                            <p>Sahara Flame offers rich Middle Eastern flavours with smoky grilled meats and fresh dips.</p>
+                            <!--Reserve button -->
+                            <p><a class="buttonReserve" href="reservation.html">Reserve Now</a></p>
+                        </div>
+					</div>
+                </article>
+                <!--african-->
+                <article class="restaurantItem">
+                    <img class="restaurantImage" src="images/african.png" alt="African traditional stews and grilled dishes" height="150" width="180">
+                    <h3>Savannah Taste</h3>
+
+                    <div class="restaurantContent">	
+                        <div class="restaurantInfo">
+                            <ul class="restaurantDetails">
+                                <li><strong>Cuisine:</strong> African</li>
+                                <li><strong>Deposit:</strong>$15</li>
+                                <li><strong>Price Range:</strong>$22-$55 per person</li>
+                            </ul>
+                            <h4>Signature Dishes</h4>
+                            <ol class="menuList">
+                                <li>Jollof Rice - $18</li>
+                                <li>Grilled Peri-Peri Chicken - $22</li>
+                                <li>Stew of the day - ask your waiter</li>
+                                <li>Malva Pudding — $12</li>
+                            </ol>
+                            <p>Savannah Taste celebrates African cuisine with bold spices and hearty traditional dishes.</p>
+                            <!--Reserve button -->
+                            <p><a class="buttonReserve" href="reservation.html">Reserve Now</a></p>
+                        </div>
+					</div>
+                </article>
+                <!--south american-->
+                <article class="restaurantItem">
+                    <img class="restaurantImage" src="images/southam.png" alt="South American grilled meats and dishes" height="150" width="180">
+                    <h3>Rio Grill</h3>
+
+                    <div class="restaurantContent">	
+                        <div class="restaurantInfo">
+                            <ul class="restaurantDetails">
+                                <li><strong>Cuisine:</strong> South American</li>
+                                <li><strong>Deposit:</strong>$20</li>
+                                <li><strong>Price Range:</strong>$35-$75 per person</li>
+                            </ul>
+                            <h4>Signature Dishes</h4>
+                            <ol class="menuList">
+                                <li>Brazilian BBQ - $40</li>
+                                <li>Churrasco Steak - $38</li>
+                                <li>Empanadas - $16</li>
+                                <li>Dulce de Leche Dessert - $12</li>
+                            </ol>
+                            <p>Rio Grill delivers authentic South American barbeque with rich, smoky flavours.</p>
+                            <!--Reserve button -->
+                            <p><a class="buttonReserve" href="reservation.html">Reserve Now</a></p>
+                        </div>
+					</div>
+                </article>
+			</section>
+		</main>
+
+        <!--aside content-->
+        <aside class="reservationTips">
+			<h3>Reservation tips</h3>
+			<ul>
+				<li>Weekend bookings fill quickly</li>
+				<li>Deposits are refundable within 24 hours</li>
+			</ul>
+		</aside>
+	</div>
+
+	<!--Footer -->
+	<footer>
+		<p>© 2026 Dining Quest </p>
+	</footer>
+
+</body>
+</html>

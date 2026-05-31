@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />	
+	<meta name="description" content="recommendations" />
+	<meta name="keywords" content="restaurants, dining, cuisine, reservation" />
+	<meta name="author" content="105913365" />
+	<title>Dining Quest - Recommendations</title>
+
+	<link href="css/style.css" rel="stylesheet" type="text/css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/script.js"></script>
+</head>
+
+<body>
+	<!--</header> -->
+    <header id="header">
+        <div id="logo"><img src="images/logo.png" alt="Dining Quest Logo" height="180" width="150"></a></div>
+        <div id="slogan"><h1>Dining Quest</h1></div>
+    </header>
+
+
+	<!-- Navigation -->
+	<nav class="mainNav">
+		<ul>
+			<li class="nav-item"><a href="index.html">Home</a></li>
+			<li class="nav-item"><a href="restaurants.html">Restaurants</a></li>
+			<li class="nav-item"><a href="recommend.html">Recommendations</a></li>
+			<li class="nav-item"><a href="register.html">Register</a></li>
+			<li class="nav-item"><a href="reservation.html">Reservation</a></li>
+		</ul>
+	</nav>
+
+	<!--Main Layout Container-->
+    <div class="container">
+		<!-- Main Content -->
+        <main class="mainContent">
+			<section class="reccSect">
+				<h2>Restaurant Recommendations</h2>
+				<!--form -->
+				<form id="recommendationForm" method="post"
+					action="http://mercury.swin.edu.au/it000000/formtest.php">
+					<fieldset>
+						<legend>Dining Preferences</legend>
+						<!--occasion -->
+						<div class="radioinput"> <!--radio btn-->
+							<span class="radiolabel">Dining Occasion</span>
+							<input id="family" type="radio" name="occasion" value="family" />
+							<label for="family">Family</label>
+							<input id="friends" type="radio" name="occasion" value="friends" />
+							<label for="friends">Friends</label>
+							<input id="corporate" type="radio" name="occasion" value="corporate" />
+							<label for="corporate">Corporate</label>
+						</div>
+						<!--budget -->
+						<div class="textinput"> <!--txt box -->
+							<label for="budgetRange">Budget Range</label>
+							<select id="budgetRange" name="budget">
+                                <option value="">-- Select Budget --</option>
+								<option value="budget">Under $30</option>
+								<option value="standard">$30-$60</option>
+								<option value="premium">Above $60</option>
+							</select>
+						</div>
+                        <!--dietary pref-->
+						<div class="textinput"> <!--txt box -->
+							<label for="dietaryPref">Dietary Preferences</label>
+							<select id="dietaryPref" name="dietary">
+                                <option value="">Select Preference</option>
+								<option value="none">None</option>
+								<option value="vegan">Vegan</option>
+								<option value="halal">Halal</option>
+							</select>
+						</div>
+					</fieldset>
+					<!--submit btn-->
+					<div class="buttoninput">
+						<input type="submit" value="Show Recommendations" />
+					</div>
+				</form>
+			</section>
+
+			<!--result -->
+			<section id="reccResult">
+				<h3>Recommended Restaurants</h3>
+				<ul>
+					<li><strong>Halal + Family:</strong> Sahara Flame, Thai Orchid</li>
+					<li><strong>Corporate:</strong> Bella Roma, Casa Maya</li>
+					<li><strong>Budget + Friends:</strong> Casa Maya, Seoul Garden</li>
+					<li><strong>Vegan:</strong> Thai Orchid, Sahara Flame</li>
+				</ul>
+			</section>
+		</main>
+        
+		<!-- aside conent - rec tips-->
+		<aside class="reccTips">
+			<h3>Recommendation Tips</h3>
+			<p>Select your dietary needs, budget, and occasion to receive more accurate restaurant suggestions.</p>
+		</aside>
+	</div>
+
+	<!--Footer -->
+	<footer>
+		<p>© 2026 Dining Quest </p>
+	</footer>
+
+</body>
+</html>

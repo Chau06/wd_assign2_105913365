@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />	
+	<meta name="description" content="reservation" />
+	<meta name="keywords" content="restaurants, dining, cuisine, reservation" />
+	<meta name="author" content="105913365" />
+	<title>Dining Quest - Reservation</title>
+
+	<link href="css/style.css" rel="stylesheet" type="text/css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/script.js"></script>
+
+</head>
+
+<body>
+	<!--</header> -->
+    <header id="header">
+        <div id="logo"><img src="images/logo.png" alt="Dining Quest Logo" height="180" width="150"></div>
+        <div id="slogan"><h1>Dining Quest</h1></div>
+    </header>
+
+
+	<!-- Navigation -->
+	<nav class="mainNav">
+		<ul>
+			<li class="nav-item"><a href="index.html">Home</a></li>
+			<li class="nav-item"><a href="restaurants.html">Restaurants</a></li>
+			<li class="nav-item"><a href="recommend.html">Recommendations</a></li>
+			<li class="nav-item"><a href="register.html">Register</a></li>
+			<li class="nav-item"><a href="reservation.html">Reservation</a></li>
+		</ul>
+	</nav>
+
+	<!--Main Layout Container-->
+    <div class="container">
+		<!-- Main Content -->
+        <main class="mainContent">
+			<!--reservation form-->
+			<section class="reservationSect">
+				<h2>Reserve a Table</h2>
+				<form id="reservForm" method="post"
+					action="http://mercury.swin.edu.au/it000000/formtest.php">
+					<fieldset>
+						<legend>Reservation Details</legend>
+						<!--fullname-->
+						<div class="textinput">
+							<label for="fullName">Full Name</label>
+							<input id="fullName" type="text" name="fullName" />
+						</div>
+                        <!-- email -->
+                        <div class="textinput">
+                            <label for="email">Email</label>
+                            <input id="email" type="text" name="email" />
+                        </div>
+                        <!-- phone -->
+                        <div class="textinput">
+                            <label for="phone">Phone</label>
+                            <input id="phone" type="text" name="phone" />
+                        </div>
+						<!--restaurant-->
+						<div class="textinput">
+							<label for="restaurantSelect">Restaurant</label>	
+                            <select id="restaurantSelect" name="restaurant">
+                                <option value="">-- Select Restaurant --</option>
+                                <option value="bellaRoma">Bella Roma</option>
+                                <option value="seoulGarden">Seoul Garden</option>
+                                <option value="casaMaya">Casa Maya</option>
+                                <option value="thaiOrchid">Thai Orchid</option>
+                                <option value="goldenDragon">Golden Dragon</option>
+                                <option value="lePetitParis">Le Petit Paris</option>
+                                <option value="saharaFlame">Sahara Flame</option>
+                                <option value="savannahTaste">Savannah Taste</option>
+                                <option value="rioGrill">Rio Grill</option>
+                            </select>
+						</div>
+                        <!-- deposit display -->
+                        <div class="textinput">
+                            <label>Deposit Amount</label>
+                            <input id="deposit" type="text" readonly />
+                        </div>
+						<!--date -->
+						<div class="textinput">
+							<label for="reservDate">Date</label>
+							<input id="reservDate" type="date" name="date" />
+						</div>
+						<!--timme -->
+						<div class="textinput">
+							<label for="reservTime">Time</label>
+							<input id="reservTime" type="time" name="time" />
+						</div>
+						<!--guests -->
+						<div class="textinput">
+							<label for="guestNo">Number of Guests</label>
+							<input id="guestNo" type="number" name="guests" min="1" /> <!--minimum number of reservations is for 1 person-->
+						</div>
+                        <!-- special reuests -->
+                        <div class="textinput">
+                            <label for="requests">Special Requests</label>
+                            <textarea id="requests" name="requests"></textarea>
+                        </div>
+                        <!-- Payment Method -->
+                        <div class="radioinput">
+                            <span class="radiolabel">Payment Method</span>
+                            <input type="radio" name="payment" value="voucher" id="voucher" />
+                            <label for="voucher">Voucher</label>
+                            <input type="radio" name="payment" value="online" id="online" />
+                            <label for="online">Online Payment</label>
+                        </div>
+                        <!-- Voucher -->
+                        <div class="textinput" id="voucherSection" style="display:none;">
+                            <label for="voucherCode">Voucher Code</label>
+                            <input id="voucherCode" type="text" />
+                        </div>
+                        <!-- Card -->
+                        <div class="textinput" id="cardSection" style="display:none;">
+                            <label for="cardNumber">Credit Card</label>
+                            <input id="cardNumber" type="text" />
+                        </div>
+                        <!-- Billing email -->
+                        <div class="textinput">
+                            <label for="billingEmail">Billing Email</label>
+                            <input id="billingEmail" type="text" />
+                            <input type="checkbox" id="sameEmail" /> Same as email
+                        </div>
+					</fieldset>
+
+                    <!--submit btn-->
+                    <div class="buttoninput">
+                        <input type="submit" value="Reserve Now" />
+                    </div>
+
+                </form>
+					
+				<!--error msg -->
+				<div id="reservMsg"></div> <!--reference to js-->
+			</section>
+		</main>
+	</div>
+
+	<!--Footer -->
+	<footer>
+		<p>© 2026 Dining Quest </p>
+	</footer>
+
+</body>
+</html>

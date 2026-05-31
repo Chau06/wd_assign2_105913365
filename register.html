@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />	
+	<meta name="description" content="register" />
+	<meta name="keywords" content="restaurants, dining, cuisine, reservation" />
+	<meta name="author" content="105913365" />
+	<title>Dining Quest - Register</title>
+
+	<link href="css/style.css" rel="stylesheet" type="text/css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/script.js"></script>
+</head>
+
+<body>
+	<!--</header> -->
+    <header id="header">
+        <div id="logo"><img src="images/logo.png" alt="Dining Quest Logo" height="180" width="150"></a></div>
+        <div id="slogan"><h1>Dining Quest</h1></div>
+    </header>
+
+
+	<!-- Navigation -->
+	<nav class="mainNav">
+		<ul>
+			<li class="nav-item"><a href="index.html">Home</a></li>
+			<li class="nav-item"><a href="restaurants.html">Restaurants</a></li>
+			<li class="nav-item"><a href="recommend.html">Recommendations</a></li>
+			<li class="nav-item"><a href="register.html">Register</a></li>
+			<li class="nav-item"><a href="reservation.html">Reservation</a></li>
+		</ul>
+	</nav>
+
+	<!--Main Layout Container-->
+    <div class="container">
+		<!-- Main Content -->
+        <main class="mainContent">
+			<section class="regSect">
+			<h2>Create Account</h2>
+			<!--form -->
+				<form id="regform" method="post"
+					action="http://mercury.swin.edu.au/it000000/formtest.php">
+
+					<!--account info-->
+					<fieldset>
+						<legend>Account Information</legend>
+							<!--username -->
+							<div class="textinput">
+								<label for="userName">Username</label>
+								<input id="userName" type="text" name="username"  /> 
+							</div>
+							<!--email -->
+							<div class="textinput">
+								<label for="emailAdd">Email Address</label>
+								<input id="emailAdd" type="email" name="email" />
+							</div>
+							<!--phone number-->
+							<div class="textinput">
+								<label for="phoneNum">Phone Number</label>
+								<input id="phoneNum" type="text" name="phone" />
+							</div>
+							<!--password-->
+							<div class="textinput">
+								<label for="password">Password</label>
+								<input id="password" type="password" name="pass" />
+							</div>
+							<!--confirm password-->
+							<div class="textinput">
+								<label for="confirmPass">Confirm Password</label>
+								<input id="confirmPass" type="password" name="confirmPass" />
+							</div>
+                            <!-- dietary pref-->
+                            <div class="textinput">
+                                <label for="dietary">Dietary Preferences</label>
+                                <select id="dietary" name="dietary">
+                                    <option value="">-- Select Preference --</option>
+                                    <option value="none">None</option>
+                                    <option value="vegan">Vegan</option>
+                                    <option value="halal">Halal</option>
+                                </select>
+                            </div>
+					</fieldset>
+
+					<!--submit btn-->
+					<div class="buttoninput">
+						<input type="submit" value="Register" />
+					</div>
+				</form>
+                <div id="regError"></div> <!-- js validation referenece-->
+		 	</section>
+		</main>
+	</div>
+
+	<!--Footer -->
+	<footer>
+		<p>© 2026 Dining Quest </p>
+	</footer>
+
+</body>
+</html>
